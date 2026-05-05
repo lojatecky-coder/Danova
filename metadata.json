@@ -1,0 +1,12 @@
+{
+  "name": "DANOVA.AI",
+  "description": "AI-powered SDR Command Center for intelligent lead management and outreach.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "Dashboard",
+    "AI Lead Scoring",
+    "Advanced Prospecting",
+    "Outreach Editor",
+    "Intelligent Inbox"
+  ]
+}
